@@ -8,7 +8,9 @@ A modern implementation of the classic Tic Tac Toe game built with C++ and Rayli
 - **Single Player**: Challenge yourself against an intelligent AI opponent
 - **Double Player**: Play locally with a friend in turn-based gameplay
 
+<p align="center">
 <img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/9c34ce7a-5190-4a71-afee-fdb37ca5de89" />
+</p>
 
 ### Core Functionality
 - Interactive graphical user interface with smooth animations
@@ -116,12 +118,7 @@ TicTacToe/
 - **Utils**: Provides game logic utilities and constants
 
 ### AI Strategy
-The computer player implements a strategic decision-making process:
-1. **Win Detection**: Attempts to complete winning combinations
-2. **Block Detection**: Prevents opponent from winning
-3. **Center Control**: Prioritizes the center position
-4. **Corner Strategy**: Favors corner positions over edges
-5. **Fallback**: Takes any available position
+The computer player uses the **Minimax algorithm with Alpha-Beta Pruning** to play optimally. It evaluates all possible future game states recursively, choosing the move that maximizes its chance of winning while minimizing the opponent's. Alpha-beta pruning eliminates branches that can't affect the final decision, making the search more efficient. The algorithm also factors in move depth to prefer winning sooner and losing later.
 
 ## Build Configuration
 
@@ -137,17 +134,3 @@ The project uses a comprehensive Makefile with the following features:
 - `-Wall -Wextra`: Comprehensive warning detection
 - `-O2`: Optimization for performance
 - `-mwindows`: Windows subsystem compatibility
-
-## Future Improvements
-
-### Enhanced AI Development
-I plan to significantly improve the AI opponent in single-player mode by implementing:
-
-- **Minimax Algorithm**: Advanced decision tree evaluation for optimal move selection
-- **Alpha-Beta Pruning**: Performance optimization for faster AI calculations
-- **Difficulty Levels**: Multiple AI skill levels (Easy, Medium, Hard, Expert)
-- **Learning Capabilities**: Adaptive AI that improves based on player patterns
-- **Advanced Heuristics**: More sophisticated position evaluation and strategic planning
-- **Move Prediction**: Anticipation of player strategies and counter-moves
-
-These improvements will provide a more challenging and engaging single-player experience, making the AI a formidable opponent for players of all skill levels.
