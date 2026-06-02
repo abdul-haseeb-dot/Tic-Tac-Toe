@@ -118,7 +118,7 @@ TicTacToe/
 - **Utils**: Provides game logic utilities and constants
 
 ### AI Strategy
-The computer player uses the **Minimax algorithm with Alpha-Beta Pruning** to play optimally. It evaluates all possible future game states recursively, choosing the move that maximizes its chance of winning while minimizing the opponent's. Alpha-beta pruning eliminates branches that can't affect the final decision, making the search more efficient. The algorithm also factors in move depth to prefer winning sooner and losing later.
+The computer player uses the Minimax algorithm with Alpha-Beta Pruning to play optimally. It evaluates all possible future game states recursively, choosing the move that maximizes its chance of winning while minimizing the opponent's. Alpha-beta pruning eliminates branches that can't affect the final decision, making the search more efficient. The algorithm also factors in move depth to prefer winning sooner and losing later.
 
 ## Build Configuration
 
